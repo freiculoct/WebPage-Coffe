@@ -1,0 +1,23 @@
+.btn-personal {
+    background-color: rgb(146, 96, 61);
+    color: white;
+}
+
+.btn-personal:hover{
+    border: 1px solid rgb(146, 96, 61);
+    color: rgb(146, 96, 61);
+}
+
+.btn-border {
+    border: 1px solid rgb(146, 96, 61);
+    color: rgb(146, 96, 61);
+}
+
+.btn-border:hover {
+    background-color: rgb(146, 96, 61);
+    color: white;
+}
+
+.hero {
+    background-color: rgb(249, 245, 240);
+}
